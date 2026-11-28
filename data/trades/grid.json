@@ -3364,5 +3364,22 @@
    "sol": 13.548675939337652,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1795907823226,
+  "side": "sell",
+  "mid": 70.60761761258627,
+  "failed": false,
+  "fillPrice": 70.5017061861674,
+  "solDelta": -1.3550675939337649,
+  "usdcDelta": 95.35331619387766,
+  "feeUsdc": 0.16716083480018623,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "grid step -4: SOL 100% -> target 90%",
+  "portfolioAfter": {
+   "sol": 12.193608345403888,
+   "usdc": 95.35331619387766
+  }
  }
 ]
