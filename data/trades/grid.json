@@ -3449,5 +3449,16 @@
    "sol": 12.203803746631202,
    "usdc": 95.21213126602281
   }
+ },
+ {
+  "ts": 1795992433252,
+  "side": "buy",
+  "mid": 70.25557325089679,
+  "failed": true,
+  "reason": "grid step -5: SOL 90% -> target 100% (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 12.203803746631202,
+   "usdc": 95.21213126602281
+  }
  }
 ]
