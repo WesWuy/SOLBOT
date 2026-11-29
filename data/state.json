@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1795989725151,
+ "lastRun": 1795990627812,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -38,12 +38,12 @@
   },
   "donchian": {
    "portfolio": {
-    "sol": 6.977688658282066,
-    "usdc": 0
+    "sol": 0,
+    "usdc": 488.9807046687217
    },
-   "cycleUsdcSpent": 503.89756544548743,
+   "cycleUsdcSpent": 0,
    "cycleUsdcReceived": 0,
-   "closedTrades": 104,
+   "closedTrades": 105,
    "wins": 20,
    "failedOrders": 12
   },
@@ -104,10 +104,10 @@
   },
   "grid": {
    "portfolio": {
-    "sol": 12.200188522738227,
-    "usdc": 95.92863925247528
+    "sol": 13.560004162923558,
+    "usdc": 1.4210854715202004e-14
    },
-   "cycleUsdcSpent": 3071.6685013686515,
+   "cycleUsdcSpent": 3167.597140621127,
    "cycleUsdcReceived": 2152.2664353160694,
    "closedTrades": 2,
    "wins": 2,
