@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1796051171061,
+ "lastRun": 1796052073944,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -27,12 +27,12 @@
   },
   "ema-cross": {
    "portfolio": {
-    "sol": 6.6095345781048,
-    "usdc": 0
+    "sol": 0,
+    "usdc": 466.64881506845086
    },
-   "cycleUsdcSpent": 477.7446863894084,
+   "cycleUsdcSpent": 0,
    "cycleUsdcReceived": 0,
-   "closedTrades": 99,
+   "closedTrades": 100,
    "wins": 20,
    "failedOrders": 20
   },
