@@ -1,14 +1,14 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1796052976711,
+ "lastRun": 1796102768289,
  "strategies": {
   "ut-bot": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 39.96656211962439
+    "sol": 0.542297734631192,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 39.96656211962439,
    "cycleUsdcReceived": 0,
    "closedTrades": 491,
    "wins": 53,
@@ -27,10 +27,10 @@
   },
   "ema-cross": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 466.64881506845086
+    "sol": 6.333993175916422,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 466.64881506845086,
    "cycleUsdcReceived": 0,
    "closedTrades": 100,
    "wins": 20,
@@ -38,10 +38,10 @@
   },
   "donchian": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 488.9807046687217
+    "sol": 6.637121563139703,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 488.9807046687217,
    "cycleUsdcReceived": 0,
    "closedTrades": 105,
    "wins": 20,
@@ -71,10 +71,10 @@
   },
   "macd": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 325.831444871198
+    "sol": 4.422567717302332,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 325.831444871198,
    "cycleUsdcReceived": 0,
    "closedTrades": 175,
    "wins": 35,
@@ -93,10 +93,10 @@
   },
   "momentum": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 454.02009363319155
+    "sol": 6.1625735589523565,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 454.02009363319155,
    "cycleUsdcReceived": 0,
    "closedTrades": 110,
    "wins": 24,
@@ -104,11 +104,11 @@
   },
   "grid": {
    "portfolio": {
-    "sol": 12.16865803527094,
-    "usdc": 97.26072614764446
+    "sol": 10.794322320737397,
+    "usdc": 197.83901530065162
    },
    "cycleUsdcSpent": 3264.8983000009953,
-   "cycleUsdcReceived": 2346.8283208435823,
+   "cycleUsdcReceived": 2447.4066099965894,
    "closedTrades": 2,
    "wins": 2,
    "failedOrders": 18
