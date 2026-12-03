@@ -790,5 +790,16 @@
    "sol": 0,
    "usdc": 809.6490312729798
   }
+ },
+ {
+  "ts": 1796340484083,
+  "side": "buy",
+  "mid": 68.99833321459901,
+  "failed": true,
+  "reason": "close 69.00 more than 1.5% below 24h TWAP 70.96 (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 809.6490312729798
+  }
  }
 ]
