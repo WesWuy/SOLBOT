@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1796507425744,
+ "lastRun": 1796525758677,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -49,12 +49,12 @@
   },
   "bollinger": {
    "portfolio": {
-    "sol": 8.11577943191918,
-    "usdc": 0
+    "sol": 0,
+    "usdc": 478.69527268970614
    },
-   "cycleUsdcSpent": 561.8122081504644,
+   "cycleUsdcSpent": 0,
    "cycleUsdcReceived": 0,
-   "closedTrades": 83,
+   "closedTrades": 84,
    "wins": 24,
    "failedOrders": 14
   },
@@ -93,10 +93,10 @@
   },
   "momentum": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 432.4913652611151
+    "sol": 7.284711685154656,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 432.4913652611151,
    "cycleUsdcReceived": 0,
    "closedTrades": 111,
    "wins": 24,
