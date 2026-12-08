@@ -17729,5 +17729,16 @@
    "sol": 0,
    "usdc": 39.68300427741957
   }
+ },
+ {
+  "ts": 1796729697578,
+  "side": "buy",
+  "mid": 60.35660265255277,
+  "failed": true,
+  "reason": "close above ATR trail (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 39.68300427741957
+  }
  }
 ]
