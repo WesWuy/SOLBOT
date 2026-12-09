@@ -3686,5 +3686,16 @@
    "sol": 0,
    "usdc": 422.83896119441204
   }
+ },
+ {
+  "ts": 1796857276562,
+  "side": "buy",
+  "mid": 62.17593885363207,
+  "failed": true,
+  "reason": "EMA9 60.55 above EMA21 60.42 (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 422.83896119441204
+  }
  }
 ]
