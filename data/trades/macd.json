@@ -6445,5 +6445,22 @@
    "sol": 0,
    "usdc": 321.682253929147
   }
+ },
+ {
+  "ts": 1796802605006,
+  "side": "buy",
+  "mid": 60.26567559170885,
+  "failed": false,
+  "fillPrice": 60.35607410509642,
+  "solDelta": 5.320214138030491,
+  "usdcDelta": -321.682253929147,
+  "feeUsdc": 0.5629439443760073,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "MACD -0.173 above signal -0.188",
+  "portfolioAfter": {
+   "sol": 5.320214138030491,
+   "usdc": 0
+  }
  }
 ]
