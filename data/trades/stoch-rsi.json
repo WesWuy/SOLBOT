@@ -4303,5 +4303,22 @@
    "sol": 5.455165791947144,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1796906599917,
+  "side": "sell",
+  "mid": 60.03685917909743,
+  "failed": false,
+  "fillPrice": 59.94680389032879,
+  "solDelta": -5.455365791947145,
+  "usdcDelta": 326.4474693497272,
+  "feeUsdc": 0.5722845693583998,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "%K 63.5 below %D 83.5 in overbought (>80)",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 326.4474693497272
+  }
  }
 ]
