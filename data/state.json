@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1796909309398,
+ "lastRun": 1796970084011,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -16,10 +16,10 @@
   },
   "stoch-rsi": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 326.4474693497272
+    "sol": 5.6708435400440065,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 326.4474693497272,
    "cycleUsdcReceived": 0,
    "closedTrades": 120,
    "wins": 30,
@@ -34,7 +34,7 @@
    "cycleUsdcReceived": 0,
    "closedTrades": 102,
    "wins": 20,
-   "failedOrders": 22
+   "failedOrders": 23
   },
   "donchian": {
    "portfolio": {
@@ -49,10 +49,10 @@
   },
   "bollinger": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 478.69527268970614
+    "sol": 8.315691494714786,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 478.69527268970614,
    "cycleUsdcReceived": 0,
    "closedTrades": 84,
    "wins": 24,
@@ -93,12 +93,12 @@
   },
   "momentum": {
    "portfolio": {
-    "sol": 7.112854741915197,
-    "usdc": 0
+    "sol": 0,
+    "usdc": 406.78976522423204
    },
-   "cycleUsdcSpent": 429.7000152234948,
+   "cycleUsdcSpent": 0,
    "cycleUsdcReceived": 0,
-   "closedTrades": 112,
+   "closedTrades": 113,
    "wins": 24,
    "failedOrders": 26
   },
