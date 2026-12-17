@@ -3824,5 +3824,16 @@
    "sol": 0,
    "usdc": 426.6900436857338
   }
+ },
+ {
+  "ts": 1797499465254,
+  "side": "buy",
+  "mid": 56.19728072957239,
+  "failed": true,
+  "reason": "close 56.20 broke above 20-bar high 56.07 (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 426.6900436857338
+  }
  }
 ]
