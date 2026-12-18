@@ -3781,5 +3781,22 @@
    "sol": 6.9102574610765615,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1797575048426,
+  "side": "sell",
+  "mid": 55.76358536916966,
+  "failed": false,
+  "fillPrice": 55.67993999111591,
+  "solDelta": -6.910457461076562,
+  "usdcDelta": 384.08938599458105,
+  "feeUsdc": 0.6733347613228319,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "EMA9 56.41 below EMA21 56.45",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 384.08938599458105
+  }
  }
 ]
