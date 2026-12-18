@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1797618953779,
+ "lastRun": 1797619856942,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -27,10 +27,10 @@
   },
   "ema-cross": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 384.08938599458105
+    "sol": 6.631023050989887,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 384.08938599458105,
    "cycleUsdcReceived": 0,
    "closedTrades": 104,
    "wins": 20,
@@ -71,10 +71,10 @@
   },
   "macd": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 311.29462241620274
+    "sol": 5.3742366574207825,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 311.29462241620274,
    "cycleUsdcReceived": 0,
    "closedTrades": 180,
    "wins": 37,
