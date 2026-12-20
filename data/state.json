@@ -1,14 +1,14 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1797748590319,
+ "lastRun": 1797766351844,
  "strategies": {
   "ut-bot": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 37.18446861323707
+    "sol": 0.6198825502455293,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 37.18446861323707,
    "cycleUsdcReceived": 0,
    "closedTrades": 501,
    "wins": 56,
@@ -93,13 +93,13 @@
   },
   "momentum": {
    "portfolio": {
-    "sol": 6.77839503169291,
-    "usdc": 0
+    "sol": 0,
+    "usdc": 403.84498852462553
    },
-   "cycleUsdcSpent": 392.4494005972711,
+   "cycleUsdcSpent": 0,
    "cycleUsdcReceived": 0,
-   "closedTrades": 115,
-   "wins": 24,
+   "closedTrades": 116,
+   "wins": 25,
    "failedOrders": 26
   },
   "grid": {
