@@ -4456,5 +4456,16 @@
    "sol": 0,
    "usdc": 308.10413694948613
   }
+ },
+ {
+  "ts": 1798057490514,
+  "side": "buy",
+  "mid": 59.259466743693025,
+  "failed": true,
+  "reason": "%K 24.3 above %D 15.3 in oversold (<20) (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 308.10413694948613
+  }
  }
 ]
