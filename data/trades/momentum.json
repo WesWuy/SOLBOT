@@ -4296,5 +4296,22 @@
    "sol": 0,
    "usdc": 386.96546479056724
   }
+ },
+ {
+  "ts": 1798058393345,
+  "side": "buy",
+  "mid": 59.41092031950767,
+  "failed": false,
+  "fillPrice": 59.500036699986936,
+  "solDelta": 6.492035915331268,
+  "usdcDelta": -386.96546479056724,
+  "feeUsdc": 0.6771895633834927,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "ROC(12) 0.53% above +0.5%",
+  "portfolioAfter": {
+   "sol": 6.492035915331268,
+   "usdc": 0
+  }
  }
 ]
