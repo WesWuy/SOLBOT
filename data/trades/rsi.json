@@ -762,5 +762,16 @@
    "sol": 13.077798814641229,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1798128312534,
+  "side": "sell",
+  "mid": 61.366026887885035,
+  "failed": true,
+  "reason": "RSI 75.4 above 70 (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 13.077798814641229,
+   "usdc": 0
+  }
  }
 ]

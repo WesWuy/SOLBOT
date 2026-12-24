@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1798102718415,
+ "lastRun": 1798128312534,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -67,7 +67,7 @@
    "cycleUsdcReceived": 0,
    "closedTrades": 21,
    "wins": 11,
-   "failedOrders": 3
+   "failedOrders": 4
   },
   "macd": {
    "portfolio": {
