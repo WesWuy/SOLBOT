@@ -3965,5 +3965,22 @@
    "sol": 6.919323330034802,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1798218912459,
+  "side": "sell",
+  "mid": 60.867860942242984,
+  "failed": false,
+  "fillPrice": 60.77655915082962,
+  "solDelta": -6.919523330034802,
+  "usdcDelta": 419.7967314901852,
+  "feeUsdc": 0.7359321613902571,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "close 60.87 below channel mid 61.28",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 419.7967314901852
+  }
  }
 ]
