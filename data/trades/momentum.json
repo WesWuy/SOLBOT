@@ -4313,5 +4313,16 @@
    "sol": 6.492035915331268,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1798220717884,
+  "side": "sell",
+  "mid": 60.784293497432024,
+  "failed": true,
+  "reason": "ROC(12) -0.83% below -0.5% (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 6.492035915331268,
+   "usdc": 0
+  }
  }
 ]
