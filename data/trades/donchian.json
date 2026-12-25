@@ -3954,5 +3954,16 @@
    "sol": 6.919323330034802,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1798218009696,
+  "side": "sell",
+  "mid": 61.01350768113273,
+  "failed": true,
+  "reason": "close 61.01 below channel mid 61.21 (order failed: random-failure)",
+  "portfolioAfter": {
+   "sol": 6.919323330034802,
+   "usdc": 0
+  }
  }
 ]

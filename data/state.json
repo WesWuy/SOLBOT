@@ -1,16 +1,16 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1798194881207,
+ "lastRun": 1798218009696,
  "strategies": {
   "ut-bot": {
    "portfolio": {
-    "sol": 0.5764506057173451,
-    "usdc": 0
+    "sol": 0,
+    "usdc": 35.05705914557756
    },
-   "cycleUsdcSpent": 35.323579465001465,
+   "cycleUsdcSpent": 0,
    "cycleUsdcReceived": 0,
-   "closedTrades": 508,
+   "closedTrades": 509,
    "wins": 57,
    "failedOrders": 88
   },
@@ -45,7 +45,7 @@
    "cycleUsdcReceived": 0,
    "closedTrades": 111,
    "wins": 21,
-   "failedOrders": 15
+   "failedOrders": 16
   },
   "bollinger": {
    "portfolio": {
@@ -71,13 +71,13 @@
   },
   "macd": {
    "portfolio": {
-    "sol": 5.344165316195955,
-    "usdc": 0
+    "sol": 0,
+    "usdc": 325.0074121103288
    },
-   "cycleUsdcSpent": 317.7353319101854,
+   "cycleUsdcSpent": 0,
    "cycleUsdcReceived": 0,
-   "closedTrades": 183,
-   "wins": 39,
+   "closedTrades": 184,
+   "wins": 40,
    "failedOrders": 39
   },
   "vwap": {
