@@ -3144,5 +3144,22 @@
    "sol": 0,
    "usdc": 471.06766562824475
   }
+ },
+ {
+  "ts": 1798273784894,
+  "side": "buy",
+  "mid": 59.825429966920375,
+  "failed": false,
+  "fillPrice": 59.915168111870756,
+  "solDelta": 7.84828498355841,
+  "usdcDelta": -471.06766562824475,
+  "feeUsdc": 0.8243684148494284,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "close 59.83 below lower band 60.20",
+  "portfolioAfter": {
+   "sol": 7.84828498355841,
+   "usdc": 0
+  }
  }
 ]
