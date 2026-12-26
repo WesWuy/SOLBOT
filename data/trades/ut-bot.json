@@ -18323,5 +18323,22 @@
    "sol": 0.5771580780364748,
    "usdc": 0
   }
+ },
+ {
+  "ts": 1798327272524,
+  "side": "sell",
+  "mid": 59.925750789246614,
+  "failed": false,
+  "fillPrice": 59.83586216306275,
+  "solDelta": -0.5773580780364748,
+  "usdcDelta": 34.474315389082264,
+  "feeUsdc": 0.060435814606455265,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "close below ATR trail",
+  "portfolioAfter": {
+   "sol": 0,
+   "usdc": 34.474315389082264
+  }
  }
 ]
