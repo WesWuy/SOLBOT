@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1798450326985,
+ "lastRun": 1798451229932,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -16,10 +16,10 @@
   },
   "stoch-rsi": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 303.58831915482676
+    "sol": 5.147097204454125,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 303.58831915482676,
    "cycleUsdcReceived": 0,
    "closedTrades": 125,
    "wins": 31,
