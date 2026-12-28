@@ -1,14 +1,14 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1798452132872,
+ "lastRun": 1798490104628,
  "strategies": {
   "ut-bot": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 34.235716847777226
+    "sol": 0.5751619101475725,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 34.235716847777226,
    "cycleUsdcReceived": 0,
    "closedTrades": 512,
    "wins": 57,
