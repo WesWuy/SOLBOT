@@ -790,5 +790,22 @@
    "sol": 0,
    "usdc": 805.4479860444163
   }
+ },
+ {
+  "ts": 1798449424258,
+  "side": "buy",
+  "mid": 58.62103456809882,
+  "failed": false,
+  "fillPrice": 58.70896611995097,
+  "solDelta": 13.695126373591233,
+  "usdcDelta": -805.4479860444163,
+  "feeUsdc": 1.4095339755777285,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "RSI 28.6 below 30",
+  "portfolioAfter": {
+   "sol": 13.695126373591233,
+   "usdc": 0
+  }
  }
 ]
