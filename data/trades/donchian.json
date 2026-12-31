@@ -4061,5 +4061,22 @@
    "sol": 0,
    "usdc": 405.86332217014433
   }
+ },
+ {
+  "ts": 1798688237621,
+  "side": "buy",
+  "mid": 61.22853913467807,
+  "failed": false,
+  "fillPrice": 61.32038194338009,
+  "solDelta": 6.606951627503607,
+  "usdcDelta": -405.86332217014433,
+  "feeUsdc": 0.7102608137977526,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "close 61.23 broke above 20-bar high 61.17",
+  "portfolioAfter": {
+   "sol": 6.606951627503607,
+   "usdc": 0
+  }
  }
 ]

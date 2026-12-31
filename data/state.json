@@ -1,7 +1,7 @@
 {
  "version": 2,
  "startedAt": 1783879069125,
- "lastRun": 1798687334853,
+ "lastRun": 1798688237621,
  "strategies": {
   "ut-bot": {
    "portfolio": {
@@ -38,10 +38,10 @@
   },
   "donchian": {
    "portfolio": {
-    "sol": 0,
-    "usdc": 405.86332217014433
+    "sol": 6.606951627503607,
+    "usdc": 0
    },
-   "cycleUsdcSpent": 0,
+   "cycleUsdcSpent": 405.86332217014433,
    "cycleUsdcReceived": 0,
    "closedTrades": 114,
    "wins": 22,
