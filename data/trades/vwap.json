@@ -971,5 +971,22 @@
    "sol": 0,
    "usdc": 741.4654639999688
   }
+ },
+ {
+  "ts": 1798845138969,
+  "side": "buy",
+  "mid": 58.73325640548353,
+  "failed": false,
+  "fillPrice": 58.82135629009176,
+  "solDelta": 12.583119156866289,
+  "usdcDelta": -741.4654639999688,
+  "feeUsdc": 1.2975645619999454,
+  "txCostSol": 0.0002,
+  "slippagePct": 0.0015,
+  "reason": "close 58.73 more than 1.5% below 24h TWAP 59.98",
+  "portfolioAfter": {
+   "sol": 12.583119156866289,
+   "usdc": 0
+  }
  }
 ]
